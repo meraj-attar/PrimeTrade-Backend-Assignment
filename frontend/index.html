@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeTrade AI - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🚀 PrimeTrade AI</h1>
+        <p>Secure Task Management Dashboard</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Register Card -->
+        <div class="card">
+            <h2>Create Account</h2>
+
+            <input 
+                type="text" 
+                id="registerName" 
+                placeholder="Enter your name">
+
+            <input 
+                type="email" 
+                id="registerEmail" 
+                placeholder="Enter email">
+
+            <input 
+                type="password" 
+                id="registerPassword" 
+                placeholder="Create password">
+
+            <button onclick="register()">
+                Register
+            </button>
+        </div>
+
+
+        <!-- Login Card -->
+        <div class="card">
+            <h2>Login</h2>
+
+            <input 
+                type="email"
+                id="loginEmail"
+                placeholder="Email">
+
+            <input 
+                type="password"
+                id="loginPassword"
+                placeholder="Password">
+
+            <button onclick="login()">
+                Login
+            </button>
+        </div>
+
+
+        <!-- Task Dashboard -->
+        <div class="card dashboard">
+
+            <h2>📋 Task Dashboard</h2>
+
+            <input 
+                type="text"
+                id="taskTitle"
+                placeholder="Task title">
+
+            <textarea 
+                id="taskDescription"
+                placeholder="Task description">
+            </textarea>
+
+
+            <button onclick="createTask()">
+                Add Task
+            </button>
+
+
+            <button onclick="loadTasks()">
+                Load My Tasks
+            </button>
+
+
+            <div id="taskList">
+
+                <!-- Tasks appear here -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Message Box -->
+    <div id="message"></div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
